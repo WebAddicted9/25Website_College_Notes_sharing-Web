@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>NotesHub | Login / Signup</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css" />
+</head>
+<body data-active="auth">
+    <header id="app-header"></header>
+
+    <main class="container">
+        <div class="grid grid-2">
+            <section>
+                <h2>Login</h2>
+                <form id="login-form" class="form">
+                    <input class="input" id="login-email" type="email" placeholder="Email" required />
+                    <input class="input" id="login-password" type="password" placeholder="Password" required />
+                    <button class="btn btn--primary" type="submit">Login</button>
+                    <div id="login-msg" class="hint"></div>
+                </form>
+            </section>
+            <section>
+                <h2>Signup</h2>
+                <form id="signup-form" class="form">
+                    <input class="input" id="signup-name" type="text" placeholder="Full name" required />
+                    <input class="input" id="signup-email" type="email" placeholder="Email" required />
+                    <input class="input" id="signup-password" type="password" placeholder="Password" required />
+                    <button class="btn btn--secondary" type="submit">Create account</button>
+                    <div id="signup-msg" class="hint"></div>
+                </form>
+            </section>
+        </div>
+    </main>
+
+    <footer id="app-footer"></footer>
+
+    <script type="module" src="js/firebase.js"></script>
+    <script type="module" src="js/ui.js"></script>
+    <script type="module" src="js/auth.js"></script>
+</body>
+</html>
+
+

@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>NotesHub | Upload</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css" />
+</head>
+<body data-active="upload">
+    <header id="app-header"></header>
+
+    <main class="container">
+        <div class="section-head">
+            <h2>Upload Notes</h2>
+        </div>
+        <form id="upload-form" class="form" aria-label="Upload form">
+            <div class="form-row">
+                <div>
+                    <label class="label" for="title">Title</label>
+                    <input class="input" type="text" id="title" required />
+                </div>
+                <div>
+                    <label class="label" for="subject">Subject</label>
+                    <select id="subject" required></select>
+                </div>
+            </div>
+            <div>
+                <label class="label" for="description">Description</label>
+                <textarea id="description" rows="3" placeholder="Brief overview" required></textarea>
+            </div>
+            <div>
+                <label class="label" for="tags">Tags</label>
+                <input class="input" type="text" id="tags" placeholder="e.g., trees, sorting, dp" />
+                <div class="hint">Comma-separated. Max 10 tags.</div>
+            </div>
+            <div>
+                <label class="label" for="file">File</label>
+                <input type="file" id="file" accept=".pdf,.doc,.docx" required />
+                <div class="hint">PDF or Word documents only. Max 20MB.</div>
+            </div>
+            <div id="progress" class="hint"></div>
+            <div>
+                <button class="btn btn--primary" type="submit">Upload</button>
+            </div>
+            <div id="upload-message" class="hint"></div>
+        </form>
+    </main>
+
+    <footer id="app-footer"></footer>
+
+    <script type="module" src="js/constants.js"></script>
+    <script type="module" src="js/firebase.js"></script>
+    <script type="module" src="js/ui.js"></script>
+    <script type="module" src="js/utils.js"></script>
+    <script type="module" src="js/upload.js"></script>
+</body>
+</html>
+
+

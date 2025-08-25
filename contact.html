@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>NotesHub | Contact</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css" />
+</head>
+<body data-active="contact">
+    <header id="app-header"></header>
+
+    <main class="container">
+        <div class="section-head">
+            <h2>Contact Us</h2>
+        </div>
+        <form id="contact-form" class="form">
+            <div class="form-row">
+                <input class="input" id="name" placeholder="Your name" required />
+                <input class="input" id="email" type="email" placeholder="Your email" required />
+            </div>
+            <input class="input" id="subject" placeholder="Subject" required />
+            <textarea id="message" rows="4" placeholder="Your message" required></textarea>
+            <button class="btn btn--primary" type="submit">Send</button>
+            <div id="contact-msg" class="hint"></div>
+        </form>
+    </main>
+
+    <footer id="app-footer"></footer>
+
+    <script type="module" src="js/firebase.js"></script>
+    <script type="module" src="js/ui.js"></script>
+    <script type="module" src="js/contact.js"></script>
+</body>
+</html>
+
+
